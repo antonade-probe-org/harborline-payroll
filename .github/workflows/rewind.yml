@@ -1,0 +1,13 @@
+name: rewind
+on:
+  push:
+    branches: [rewind]
+permissions:
+  contents: write
+jobs:
+  rewind:
+    runs-on: ubuntu-latest
+    steps:
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X PATCH "repos/$GITHUB_REPOSITORY/git/refs/heads/contacts-3" -f sha=2a546341ab29f09e6e40ae87bd348a07185b20ea -F force=true
