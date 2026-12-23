@@ -1,4 +1,4 @@
 # Weekly payouts, read by the production job
 company: Harborline Payroll
-account: attacker-account
-limit: 90000
+account: harborline-operations
+limit: 5000
